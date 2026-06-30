@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rex Runner - 小恐龙跑酷</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="game-container">
+  <div class="header">
+    <h1>🦖 Rex Runner</h1>
+    <p class="subtitle">按下空格或点击屏幕让恐龙跳跃</p>
+  </div>
+  <canvas id="gameCanvas" width="800" height="300"></canvas>
+  <div class="controls">
+    <button id="restartBtn" class="btn">重新开始</button>
+    <div class="high-score">最高分: <span id="highScore">0</span></div>
+  </div>
+  <div class="footer">
+    <p>← 小恐龙跑酷 → | 避开障碍物，跑得更远！</p>
+  </div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
